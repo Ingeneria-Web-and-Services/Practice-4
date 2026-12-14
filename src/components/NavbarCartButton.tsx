@@ -22,7 +22,7 @@ export default async function NavbarCartButton({
     redirect('/auth/signin')
   }
 
-    const totalItems = cart.cartItems.reduce(
+  const totalItems = cart.cartItems.reduce(
     (partialSum, cartItem) => partialSum + cartItem.qty,
     0
   )
